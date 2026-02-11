@@ -1,3 +1,8 @@
+## Task
+
+Erstellen Sie eine Klasse nach dem Singelton-Entwurfsmuster in PHP, die eine
+Datenbankverbindung zu einem DB-Server erstellt.
+
 ## Installation
 
 ```bash
