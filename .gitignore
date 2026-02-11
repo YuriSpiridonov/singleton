@@ -1,0 +1,30 @@
+# Dependencies
+/vendor/
+
+# Environment variables
+.env
+
+# Composer
+composer.phar
+composer-setup.php
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+mongodb_page.html
+php_mongodb.zip
